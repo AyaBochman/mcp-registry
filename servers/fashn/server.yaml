@@ -1,0 +1,24 @@
+name: fashn
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: media
+  tags:
+    - media
+    - fashion
+    - ecommerce
+    - image-generation
+    - video-generation
+    - remote
+about:
+  title: FASHN
+  description: The AI agent for fashion e-commerce. Create on-model photos, packshots, lookbooks and fashion videos from product photos
+  icon: https://fashn.ai/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://api.fashn.ai/mcp
+oauth:
+  - provider: fashn
+    secret: fashn.personal_access_token
+    env: FASHN_PERSONAL_ACCESS_TOKEN
